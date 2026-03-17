@@ -128,9 +128,8 @@ If you're building something interesting, I'd love to hear about it.
 
 Feel free to reach out if you'd like to collaborate or discuss a project.
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_PROFILE
-- Email: your@email.com
+- GitHub: https://github.com/hightechhighlevel
+- Email: hightechhighlevel@gmail.com
 
 ---
 
